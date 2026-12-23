@@ -1,0 +1,343 @@
+
+/* =================================
+   1. GENERAL PAGE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #263445;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/* =================================
+   2. ELEMENT SELECTORS
+================================= */
+
+h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #163a63;
+    margin-bottom: 0px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+h3 {
+    color: #234e78;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #536273;
+}
+
+a {
+    color: #1672ce;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #0b3d70;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   3. GROUP SELECTOR
+================================= */
+
+h1, h2, h3 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+
+/* =================================
+   4. HEADER
+================================= */
+
+header {
+    background-color: #163a63;
+    color: white;
+    text-align: center;
+    padding: 45px 90px;
+}
+
+header p {
+    color: #dce8f5;
+    font-size: 18px;
+}
+
+
+/* =================================
+   5. DESCENDANT SELECTOR
+================================= */
+
+nav a {
+    color: white;
+    font-weight: 600;
+    padding: 10px 16px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #1a5a99;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   6. MAIN CONTENT
+================================= */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+/* =================================
+   7. CLASS SELECTOR
+================================= */
+
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =================================
+   8. ID SELECTOR
+================================= */
+
+#main-title {
+    font-size: 46px;
+    letter-spacing: -1px;
+}
+
+
+/* =================================
+   9. PROFILE IMAGE
+================================= */
+
+figure {
+    margin: 20px 0;
+}
+
+figure img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 500%;
+     display: block;
+    margin: 0 auto;
+}
+
+figcaption {
+    color: #718096;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+/* =================================
+   10. LISTS
+================================= */
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* =================================
+   11. TABLES
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+    color: #163a63;
+}
+
+th {
+    background-color: #163a63;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #dce3eb;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f7fb;
+}
+
+
+/* =================================
+   12. CONTACT FORM
+================================= */
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: #263445;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #1672ce;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0b3d70;
+}
+
+
+/* =================================
+   13. VIDEO
+================================= */
+
+video {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   14. FOOTER
+================================= */
+
+footer {
+    background-color: #163a63;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #dce8f5;
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* =================================
+   15. BACK TO TOP
+================================= */
+
+main > p:last-child {
+    text-align: right;
+    margin: 20px 0;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   16. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 35px 15px;
+    }
+
+    h1, #main-title {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 22px 17px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
